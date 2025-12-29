@@ -26,7 +26,7 @@ This project is designed to clearly show how APIs work through a simple frontend
 
 ## ▶️ How to Run
 1. Clone the repository
-  git clone 
+  git clone https://github.com/teenareddydharmala/api-test.git
 2. Open the `index.html` file in any modern web browser.
 3. Click the button to load NASA’s Astronomy Picture of the Day.
 
