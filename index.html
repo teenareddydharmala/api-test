@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NASA API Demo</title>
+</head>
+<body>
+
+  <h1>NASA API Demo</h1>
+  <button onclick="getNASAData()">Load Space Image</button>
+
+  <h2 id="title"></h2>
+  <img id="image" width="400"/>
+  <p id="description"></p>
+
+  <script>
+    function getNASAData() {
+      fetch("https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY")
+        .then(response => response.json())
+        .then(data => {
+          document.getElementById("title").innerText = data.title;
+          document.getElementById("image").src = data.url;
+          document.getElementById("description").innerText = data.explanation;
+        });
+    }
+  </script>
+
+</body>
+</html>
